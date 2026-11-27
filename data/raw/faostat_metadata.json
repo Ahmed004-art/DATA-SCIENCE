@@ -1,0 +1,20 @@
+{
+  "source_name": "FAOSTAT Production: Crops and livestock products (QCL)",
+  "source_url": "https://www.fao.org/faostat/en/#data/QCL",
+  "bulk_download_url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_Africa.zip",
+  "license": "CC BY 4.0",
+  "raw_file": "data\\raw\\faostat_Production_Crops_Livestock_E_Africa.zip",
+  "raw_africa_rows": 14750,
+  "raw_africa_cols": 201,
+  "sierra_leone_total_rows": 252,
+  "sierra_leone_rice_wide_rows": 3,
+  "year_min": 1961,
+  "year_max": 2024,
+  "total_years": 64,
+  "missing_rice_values": 0,
+  "elements_and_units": {
+    "Area harvested": "ha",
+    "Yield": "kg/ha",
+    "Production": "t"
+  }
+}

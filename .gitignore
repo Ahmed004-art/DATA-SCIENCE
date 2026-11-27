@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large raw raster archives (re-downloadable via src/acquire_chirps.py)
+data/raw/chirps/*.tif
+data/raw/chirps/*.tif.gz

@@ -1,0 +1,14 @@
+year,variable,value,z_score,iqr_outlier,z_gt_2,rice_production_flag,rice_yield_flag
+1991,annual_rainfall_mm,2515.114990234375,-2.3422079447266158,True,True,A,A
+1991,chirps_wet_season_mm,2353.450408935547,-2.058057419129927,False,True,A,A
+2002,annual_mean_temperature_c,27.565999999999995,2.413505746877359,False,True,A,E
+2003,annual_max_temperature_c,40.916,2.3691343951053083,True,True,A,E
+2003,annual_mean_temperature_c,27.686,2.601393667724153,True,True,A,E
+2006,annual_max_temperature_c,40.874,2.3329650019642374,True,True,A,E
+2018,rice_harvested_area_ha,1169418.0,2.9626578507347,True,True,A,A
+2018,rice_yield_tonnes_per_ha,0.7856000000000001,-2.0360025221691784,False,True,A,A
+2021,rice_production_tonnes,1978905.17,3.258066037888338,True,True,A,A
+2021,rice_yield_tonnes_per_ha,2.0953000000000004,2.4317241381461465,True,True,A,A
+2022,rice_yield_tonnes_per_ha,2.1098000000000003,2.4811874019276017,True,True,A,E
+2024,annual_rainfall_mm,2538.989013671875,-2.207530278312587,False,True,A,E
+2024,rice_harvested_area_ha,987345.0,2.1433995421758283,False,True,A,E

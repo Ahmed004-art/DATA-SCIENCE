@@ -1,0 +1,8 @@
+step,dataset,operation,details,rows_affected
+1,FAOSTAT QCL,Filter Sierra Leone Rice & reshape wide (Y1961-Y2024) to long,"Filtered 252 SL rows to 3 Rice elements, reshaped to 64 annual rows (1961-2024).",64
+2,FAOSTAT QCL,Temporal alignment to 1981-2024,Aligned 1961-2024 (64 yrs) to climate overlap window 1981-2024 (44 yrs).,20
+3,FAOSTAT QCL,Unit standardization & internal consistency check,Converted rice_yield_kg_per_ha to tonnes/ha (/1000). Max relative diff Production vs Yield*Area = 0.0038%.,44
+4,NASA POWER,Missing sentinel (-999) replacement & multi-point aggregation,"Converted -999 sentinels to NaN across 5 SL points (16,200 monthly rows). ALLSKY_SFC_SW_DWN missing for years [1981, 1982, 1983] (CERES starts 1984); preserved as NaN (not fabricated).",3
+5,CHIRPS v3.0,"Country-mask spatial aggregation (EPSG:4326, 0.05 deg)",Masked Africa GeoTIFFs to geoBoundaries SLE ADM0 (2393 valid pixels/slice) for 44 annual & 528 monthly rasters (1981-2024).,44
+6,Integrated 1981-2024,IQR outlier flagging (non-destructive),"Flagged IQR outliers without deletion: prod=1, yield=2, chirps_rain=1, nasa_precip=1.",44
+7,CHIRPS vs NASA POWER,Cross-source precipitation validation,Pearson r between CHIRPS annual_rainfall_mm and NASA PRECTOTCORR annual mm = 0.0093. Mean diff = 401.3 mm.,44
